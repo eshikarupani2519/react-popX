@@ -1,0 +1,117 @@
+.App {
+  text-align: center;
+}
+.form{
+  width: 60%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 2rem;
+}
+.form label{
+  justify-self:flex-start;
+}
+.text-purple{
+  color: rgb(110, 38, 255);
+}
+.text-red{
+  color: rgb(255, 0, 0);
+}
+.form input{
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #c3c1c1;
+  margin-bottom: 1rem;
+}
+.profile-header{
+  margin-top: 1rem;
+  display: flex;
+}
+.profile-img{
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+.links{
+  display: flex;
+  flex-direction: column;
+ margin-left: 1rem;
+  
+  
+}
+.welcomePage{
+  height: 100vh;
+  display: flex;
+  margin: auto;
+  width: 70%;
+  flex-direction: column;
+  justify-content:flex-end;
+  margin-bottom: 1.5rem;
+  
+}
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0.4rem;
+}
+.create-button, .login-button,button {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
+.login-button{
+  background-color: rgb(204, 185, 250);
+  border: 2px solid rgb(204, 185, 250);
+  color: rgb(50, 50, 50);
+}
+.create-button,button{
+  color:white;
+background-color: rgb(110, 38, 255);
+border: 2px solid rgb(110, 38, 255);
+}
+button{
+  text-align: center;
+}
+.text-muted{
+  color: #6c757d;
+  
+}
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
